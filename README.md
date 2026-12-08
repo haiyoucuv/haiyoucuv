@@ -1,11 +1,18 @@
-<a href="">
-  <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api?username=haiyoucuv&count_private=true&show_icons=true&hide_border=true" />
-</a>
-<a href="">
-  <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=haiyoucuv&langs_count=6&hide_title=true&hide_border=true&layout=compact&hide=makefile" />
-</a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haiyoucuv/haiyoucuv/output/github-stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haiyoucuv/haiyoucuv/output/github-stats.svg">
+    <img align="center" alt="haiyoucuv's GitHub Stats" src="https://raw.githubusercontent.com/haiyoucuv/haiyoucuv/output/github-stats.svg" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haiyoucuv/haiyoucuv/output/top-langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haiyoucuv/haiyoucuv/output/top-langs.svg">
+    <img align="center" alt="haiyoucuv's Top Languages" src="https://raw.githubusercontent.com/haiyoucuv/haiyoucuv/output/top-langs.svg" />
+  </picture>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haiyoucuv/haiyoucuv/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haiyoucuv/haiyoucuv/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/lxfriday/lxfriday/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/haiyoucuv/haiyoucuv/output/github-contribution-grid-snake.svg">
 </picture>
