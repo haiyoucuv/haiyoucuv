@@ -1,0 +1,46 @@
+<svg width="330" height="128" viewBox="0 0 330 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top Languages">
+  <style>
+    .lang { font: 500 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; fill: #c9d1d9; }
+    .pct { font-weight: 400; fill: #8b949e; }
+  </style>
+  <rect x="0" y="0" width="330" height="128" rx="6" fill="#0d1117" />
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="20" y="20" width="290" height="9" rx="4.5" />
+    </clipPath>
+  </defs>
+  <rect x="20" y="20" width="290" height="9" rx="4.5" fill="#21262d" />
+  <g clip-path="url(#lang-bar-clip)">
+      <rect x="20.00" y="20" width="142.13" height="9" fill="#3178c6" />
+      <rect x="162.13" y="20" width="44.46" height="9" fill="#555555" />
+      <rect x="206.58" y="20" width="40.53" height="9" fill="#f1e05a" />
+      <rect x="247.11" y="20" width="32.74" height="9" fill="#04133b" />
+      <rect x="279.85" y="20" width="19.46" height="9" fill="#f34b7d" />
+      <rect x="299.31" y="20" width="10.69" height="9" fill="#1d365d" />
+  </g>
+  
+    <g transform="translate(20, 52)">
+      <circle cx="5" cy="5" r="5" fill="#3178c6" />
+      <text x="16" y="9" class="lang">TypeScript <tspan class="pct">49.0%</tspan></text>
+    </g>
+    <g transform="translate(170, 52)">
+      <circle cx="5" cy="5" r="5" fill="#555555" />
+      <text x="16" y="9" class="lang">C <tspan class="pct">15.3%</tspan></text>
+    </g>
+    <g transform="translate(20, 76)">
+      <circle cx="5" cy="5" r="5" fill="#f1e05a" />
+      <text x="16" y="9" class="lang">JavaScript <tspan class="pct">14.0%</tspan></text>
+    </g>
+    <g transform="translate(170, 76)">
+      <circle cx="5" cy="5" r="5" fill="#04133b" />
+      <text x="16" y="9" class="lang">WebAssembly <tspan class="pct">11.3%</tspan></text>
+    </g>
+    <g transform="translate(20, 100)">
+      <circle cx="5" cy="5" r="5" fill="#f34b7d" />
+      <text x="16" y="9" class="lang">C++ <tspan class="pct">6.7%</tspan></text>
+    </g>
+    <g transform="translate(170, 100)">
+      <circle cx="5" cy="5" r="5" fill="#1d365d" />
+      <text x="16" y="9" class="lang">Less <tspan class="pct">3.7%</tspan></text>
+    </g>
+</svg>
